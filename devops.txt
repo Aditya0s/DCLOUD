@@ -1,0 +1,374 @@
+Traditional Software Development :
+
+Waterfall Model :
+Requirement 
+Design
+Develop
+Testing
+deployment
+maintenance 
+
+Agile Model :
+Completing software into features sprint.
+Benefits :
+faster delivery
+continuous improvement 
+user satisfaction
+reduce risk
+
+NEED OF THE DEVOPS :
+
+Development : code 
+testing : found few bugs   
+operations : it fails on the real server.
+               
+1 : Communication Gap : teams are working seperately.
+2 : slow deployment : manual 
+3 : slow releases 
+
+login page 
+username text
+pass text
+submit btn
+
+developement 
+	|
+testing
+	|
+operations
+"How will I deploy this?"
+gap of communication
+they are working in silos
+
+Devops : Development + Operations
+
+Devops is a set of tools, practices to just improving the collaboration between the development and the operations teams.
+
+Benefits :
+faster deployments 
+reliable 
+higher quality
+better collaboration
+fewer bugs 
+
+
+DevOps Principles :
+1 : Collaboration of the teams 
+2 : Automation : replacing manual tasks with the automation.
+3 : Continuous Feedbacks
+
+Process of the Automation :
+Push Code -> automatic build -> auomatic test -> automatic deploy 
+
+DevOps Lifecycle :
+1 : planning : requirement gathering
+2 : code/Implementation : writing the code 
+3 : Build : package our code / containerize our code
+4 : Test : automated tests on it.
+5 : deploy : push code to production
+6 : operate : application running on live server
+7 : monitoring : performance tracking of that software/application
+8 : feedback
+
+DevOps is Continuous in nature.
+
+DevOps Roles :
+Developer : writes code 
+devops Engineer : builds automation pipelines
+Operations engineer : Manages infrastructure 
+QA Engineer : testing applications / manages the quality
+Solution architect - bridges development and operations
+
+DevOps ToolsChain :
+
+Git -> Jenkins -> docker -> kubernetes -> cloud -> Monitoring(nagios)
+
+Git - version Controlling 
+tracking the code history or versions 
+
+Jenkins - To apply CI/CD Pipelines 
+detect new things and pushed to git.
+build the application
+test executed 
+deploy the application
+
+docker : package all the things.
+Container will include these things :
+
+application code 
+libraries 
+dependencies
+runtime environment
+
+docker is like a portable box that will make my code portable to run on any server.
+
+kubernetes : manage large number of containers 
+container deployment
+scaling
+load balancing 
+self-healing
+
+cloud :
+providing computing resources.
+
+Monitoring :
+load : CPU/Processor usage 
+network traffic
+application performance
+logs
+
+popular tools :
+Grafana
+nagios
+
+
+cloud computing : Delivery of Computing resources over the internet as the cloud computing.
+
+Services offered :
+
+storage 
+server
+databases
+networking 
+AI Services
+software
+
+types of cloud Services :
+1 : IaaS : (VM's , Storage, networking)creating ec2 instance 
+2 : PaaS : (plaform on which we are deploying the code)
+3 : SaaS : we are consuming the entire software.
+ex : Gmail
+
+Virtualization :
+one physical server can host multiple virtual machines as the virtualization.
+
+benefits :
+better utilization
+cost reduction
+easy to manage 
+
+
+types of cloud :
+public cloud  : infrastructure shared across the computers.
+ex : aws, azure, gcp
+
+private cloud : dedicated to a single company 
+ex : salesforce, erp softwares, banking software
+
+hybrid cloud : combination of the public and private 
+
+EC2 : Elastic Cloud Compute
+provides virtual server 
+
+Web Server :
+user -> browser -> cloud server ->apache web server -> default webpage->browser
+
+root directory : 
+var/www/html/ : root directory for apache web server in linux.
+
+var = variable data 
+www = web server files
+html = web pages
+
+S3 : Simple Storage Service
+images,docs,web files,text files , assets
+
+(objects)->buckets
+
+
+IAM : identity and Access Management
+a service in aws that will manage who can access my aws resources and what actions they are allowed to perform.
+
+
+
+Week 2 : Linux Fundamentals
+User -> Shell ->kernel(Controller)-> Hardware
+
+Linux File System :
+/home - user files
+/etc - configurations
+/var - logs
+/bin - commands
+/tmp - temporary files
+
+
+pwd - Present Working directory
+ls - list files
+cd - change director
+
+File/Folder Commands :
+
+mkdir 
+cd 
+nano,touch
+cp -copy
+mv -move/rename
+rm -delete 
+
+cat - view file 
+echo - writing onto file
+
+task 1: 
+RubyJwels :
+ -src
+ -static
+  -img
+  -css
+  -js
+ -templates
+
+create files in these folders access them 
+navigate them
+edit those
+
+adduser
+su - switch user
+chmod - change permissions
+
+7-rwx
+6: rw-
+5: r-x
+
+chown - change owner
+ps - processs running
+top : process monitor 
+kill PID : stops a proces
+
+Homework :
+create 3 files :
+1 read 
+2 read and write 
+3 read and write and execte
+
+enable any service : to make it run after restart
+
+Shell Scripting
+
+create a script file print those notes 
+and run that script file
+
+echo - print anything
+read- user input
+
+$(()) - perform operations inide
+
+Conditional Statement s
+
+Loops 
+
+Create a loop that will print nums from 1 to n in a script file and run that using bash script.sh
+
+drp done if you completed task
+
+
+Networking :
+Browser -> DNS -> IP -> Server -> response -> Browser
+
+IP :
+Unique address or identity over the internet or network known as IP.
+
+xx.xx.xx.xx
+
+Types of IP :
+
+IPv4: 
+IPv6:
+
+Private IP : that will be accessible over my network
+Public IP : that will be accessible from anywhere from internet
+
+DNS : name to that IP
+
+Port : enrty point or service point
+
+SSH : remote access
+
+cloud Networking = cloud + Networking
+
+1. VPC (Virtual Private Cloud)
+isolation
+security
+control
+
+2. Subnet : division of VPC
+private subnet(Db,credentials,admin details)
+public subnet(Web,static files)
+
+3. Gateway : is like a point connecting your vpc to internet.
+VPC -> Gateway -> Internet
+
+4: Security Groups
+
+Git Architecture :
+
+Working Directory -> staging area -> local repository -> remote repository(github repo)
+
+
+git init - to initialize repository
+git add - staging area
+git commit - save version with a comment
+git status - 
+git push - 
+git clone-
+
+
+
+Types of Version Control System:
+1 : centralised VCS
+recovery is difficult
+load
+things complex wen we have more no. of developers
+we have to ensure always connected to repo via network
+
+2:Distributed VCS:
+I will be having a local copy of the repository on which I will be working.
++ commit will be performed locally . Much faster.
++ if my codebase deleted ,  can easily just recover my last version on which i will be working.
++ when complete with the task push to the github over network.
+
+Stages:
+
+1: untracked : newly created and does not tracked by the git.
+2: staged : files that are added to the staging area
+3: Commited : files that are commited in a repository
+4: Modified : already tracked by git and you have performed some modifications
+
+git branch - fetches the current working branch
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
